@@ -27,6 +27,9 @@ In my own words:
 - Why `delete_note` takes an ID and not a title:
 - Whether notes should have tags, or a "follow-up" category, and why:
 
+## Practice
+
+- Practice: 1 C, 2 C, 3 A, 4 C, 5 B, 6 D, 7 C, 8 B, 9 A, 10 B, 11 D, 12 D, 13 D, 14 A, 15 B
 
 ## Reflection
 
