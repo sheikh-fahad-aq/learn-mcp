@@ -25,6 +25,10 @@ In my own words:
 
 - What `get_time` does without a timezone, or with an unknown one, and why:
 
+## Practice
+
+- Practice: 1 C, 2 A, 3 C, 4 C, 5 D, 6 A, 7 C, 8 A, 9 D, 10 D, 11 A, 12 A, 13 B, 14 B, 15 A
+
 ## Reflection
 
 - What I learned: I have learned how to create mcp and connect mcp servers on Claude and chatgpt 
